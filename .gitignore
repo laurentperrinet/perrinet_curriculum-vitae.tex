@@ -26,3 +26,7 @@
 # Compiled PDFs — produced by GitHub Actions (.github/workflows/build-cv.yml) as
 # artifacts, or regenerated locally via `make`; no longer versioned in the repo.
 *.pdf
+
+# Local Python venv (make venv) and generated exports (make export)
+.venv/
+exports/

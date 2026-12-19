@@ -33,6 +33,14 @@ Les PDF sont compilés automatiquement par [GitHub Actions](https://github.com/l
 
 Les PDF ne sont plus versionnés dans le dépôt : ils sont produits par GitHub Actions (voir *Documents* ci-dessus) ou régénérables localement via `make`.
 
+### Base de données
+
+Ce dépôt sert aussi de base de données académique :
+
+* **`data/profile.yaml`** — identité, positions, diplômes, contrats, encadrements, enseignements, logiciels et biosketchs (brouillon à valider).
+* **BibTeX** — publications et communications : la source de vérité, synchronisée avec le site [laurentperrinet.github.io](https://laurentperrinet.github.io/).
+* **Exports** — `make venv` puis `make export` génère `exports/{publications,talks,profile}.{json,csv}` pour remplir des formulaires (JSON complet, CSV aplati pour tableurs).
+
 ### Biosketch grand public
 
 Laurent Perrinet est un chercheur qui étudie le fonctionnement du cerveau. Il s'intéresse aux mécanismes qui permettent au cerveau d'effectuer des "calculs". Son but est de recréer des réseaux de neurones à grande échelle en utilisant les outils de l’intelligence artificielle.
@@ -74,6 +82,14 @@ The PDFs are built automatically by [GitHub Actions](https://github.com/laurentp
 `make` builds all the PDF files, `make clean` removes the intermediate files.
 
 The PDFs are no longer versioned in the repository: they are produced by GitHub Actions (see *Documents* above) or regenerated locally via `make`.
+
+### Database
+
+This repository doubles as an academic database:
+
+* **`data/profile.yaml`** — identity, positions, degrees, grants, supervision, teaching, software and biosketches (draft, to be validated).
+* **BibTeX** — publications and talks: the source of truth, synced with the [laurentperrinet.github.io](https://laurentperrinet.github.io/) site.
+* **Exports** — `make venv` then `make export` generates `exports/{publications,talks,profile}.{json,csv}` for filling forms (full JSON, flattened CSV for spreadsheets).
 
 ### General-audience biosketch
 

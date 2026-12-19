@@ -23,4 +23,17 @@ clean:
 touch:
 	touch *.tex
 
-.PHONY: default all pdf push clean touch
+# --- Base de données : exports JSON/CSV (scripts/export.py) ---
+VENV = .venv
+PY = $(VENV)/bin/python
+
+venv:
+	python3 -m venv $(VENV)
+	$(PY) -m pip install --upgrade pip
+	$(PY) -m pip install -r requirements.txt
+
+export:
+	@test -x $(PY) || { echo "Venv absent — lance d'abord : make venv"; exit 1; }
+	$(PY) scripts/export.py
+
+.PHONY: default all pdf push clean touch venv export
