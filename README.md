@@ -31,6 +31,8 @@ Les PDF sont compilés automatiquement par [GitHub Actions](https://github.com/l
 
 `make` construit tous les PDF, `make clean` supprime les fichiers intermédiaires.
 
+Les PDF ne sont plus versionnés dans le dépôt : ils sont produits par GitHub Actions (voir *Documents* ci-dessus) ou régénérables localement via `make`.
+
 ### Biosketch grand public
 
 Laurent Perrinet est un chercheur qui étudie le fonctionnement du cerveau. Il s'intéresse aux mécanismes qui permettent au cerveau d'effectuer des "calculs". Son but est de recréer des réseaux de neurones à grande échelle en utilisant les outils de l’intelligence artificielle.
@@ -70,6 +72,8 @@ The PDFs are built automatically by [GitHub Actions](https://github.com/laurentp
 ### Building
 
 `make` builds all the PDF files, `make clean` removes the intermediate files.
+
+The PDFs are no longer versioned in the repository: they are produced by GitHub Actions (see *Documents* above) or regenerated locally via `make`.
 
 ### General-audience biosketch
 

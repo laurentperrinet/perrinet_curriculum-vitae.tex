@@ -22,3 +22,7 @@
 *.ilg
 *.dvi
 *.ps
+
+# Compiled PDFs — produced by GitHub Actions (.github/workflows/build-cv.yml) as
+# artifacts, or regenerated locally via `make`; no longer versioned in the repo.
+*.pdf
