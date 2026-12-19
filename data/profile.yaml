@@ -1,0 +1,447 @@
+# data/profile.yaml — Identité et carrière académique de Laurent U. Perrinet.
+#
+# Base de données structurée qui alimente :
+#   - la rédaction des CV (perrinet_curriculum-vitae-*.tex, perrinet_publications_*.tex),
+#   - les exports pour remplir des formulaires (scripts/export.py -> exports/).
+#
+# Source : extrait de perrinet_curriculum-vitae-full_fr.tex et README.md (décembre 2026).
+# BROUILLON à valider par Laurent — les champs vides ("") sont ceux que le tex ne
+# précisait pas ; ne pas inventer, compléter si besoin.
+#
+# Les publications et communications ne sont PAS ici : ce sont les bases BibTeX
+# (LaurentPerrinet_publications.bib, LaurentPerrinet_talks.bib), source de vérité.
+
+identity:
+  name: "Laurent U. Perrinet"
+  orcid: "0000-0002-9536-010X"
+  email: "Laurent.Perrinet@univ-amu.fr"
+  website: "https://laurentperrinet.github.io/"
+  birth_date: "1973-02-23"
+  birth_place: "Talence (Gironde, France)"
+  address: "27, Bd. Jean Moulin, 13385 Marseille Cedex 5, France"
+
+affiliations:
+  - name: "Institut de Neurosciences de la Timone (INT)"
+    umr: "UMR 7289"
+    parent: "CNRS / Aix-Marseille Université"
+    team: "NeOpTo — NEural OPerations in TOpographies"
+
+# Positions professionnelles, de la plus récente à la plus ancienne.
+positions:
+  - role: "Directeur de Recherche (DR2, section CID51)"
+    organization: "CNRS — Institut de Neurosciences de la Timone"
+    location: "Marseille, France"
+    start: "2020"
+    end: ""            # en cours
+  - role: "Chargé de Recherche Classe Normale"
+    organization: "CNRS — Institut de Neurosciences de la Timone"
+    location: "Marseille, France"
+    start: "2019"
+    end: "2020"
+  - role: "Chargé de Recherche grade 1"
+    organization: "CNRS — Institut de Neurosciences de la Timone"
+    location: "Marseille, France"
+    start: "2012"
+    end: "2019"
+  - role: "Mission longue — groupe de neurobiologie théorique de Karl Friston"
+    organization: "Wellcome Trust Centre for Neuroimaging, University College London"
+    location: "London, UK"
+    start: "2010-10"
+    end: "2012-01"
+  - role: "Chargé de Recherche grade 2 (section 7)"
+    organization: "CNRS — Institut de Neurosciences de la Timone (ex INCM)"
+    location: "Marseille, France"
+    start: "2004"
+    end: "2012"
+
+# Diplômes & titres universitaires, du plus récent au plus ancien.
+education:
+  - degree: "Habilitation à Diriger des Recherches (HDR)"
+    institution: "Aix-Marseille Université"
+    end: "2017"
+    note: "Soutenue le 14 avril 2017 — « Codage prédictif dans les transformations visuo-motrices »"
+  - degree: "Doctorat de Sciences cognitives"
+    institution: "ONERA/DTIM, Toulouse / Université Paul Sabatier"
+    start: "1999"
+    end: "2003"
+    note: "Soutenue le 7 février 2003, mention « Très honorable avec les félicitations du jury » ; dirigée par Manuel Samuelides, co-dirigée par Simon Thorpe"
+  - degree: "DEA de Sciences cognitives"
+    institution: "Université Paris VII / Paul Sabatier / EHESS / Polytechnique"
+    start: "1998"
+    end: "1999"
+    note: "Mention TB"
+  - degree: "Diplôme d'ingénieur SupAéro"
+    field: "Traitement du signal et de l'image"
+    institution: "SupAéro, Toulouse"
+    start: "1993"
+    end: "1998"
+
+research:
+  objectives: >-
+    Mon programme de recherche vise à élucider les relations entre structure neurale
+    et fonction sensorielle : comment l'organisation topographique des neurones et la
+    nature impulsionnelle du signal nerveux permettent-elles aux systèmes sensoriels
+    de s'adapter de façon optimale aux statistiques des scènes naturelles, par des
+    mécanismes de traitement prédictif ?
+  keywords:
+    - perception
+    - vision
+    - détection du mouvement
+    - calcul parallèle événementiel
+    - émergence dans les systèmes complexes
+    - codage neural
+    - réseaux de neurones impulsionnels
+    - représentations parcimonieuses
+    - inférence bayésienne
+    - minimisation de l'énergie libre
+    - statistiques des scènes naturelles
+
+# Biosketchs (tels que dans README.md — versions sans citations).
+biosketches:
+  general_public:
+    fr: >-
+      Laurent Perrinet est un chercheur qui étudie le fonctionnement du cerveau. Il
+      s'intéresse aux mécanismes qui permettent au cerveau d'effectuer des "calculs".
+      Son but est de recréer des réseaux de neurones à grande échelle en utilisant les
+      outils de l'intelligence artificielle. Cela pourrait notamment aider à mieux
+      comprendre ce qui se passe entre deux battements de paupières : comment le cerveau
+      perçoit une image, la traite et décide d'une action comme bouger les yeux.
+      Actuellement, Laurent Perrinet mène ses recherches à l'Institut de Neurosciences
+      de la Timone (France), une unité mixte de recherche (CNRS / Aix-Marseille Université).
+    en: >-
+      Laurent Perrinet is a researcher who studies how the brain performs 'calculations'.
+      His aim is to recreate large-scale neural networks using artificial intelligence
+      tools. In particular, this could lead to a better understanding of what happens
+      between two eye blinks: how the brain perceives an image, processes it and decides
+      on an action such as eye movement. Laurent Perrinet is currently conducting his
+      research at the Institut de Neurosciences de la Timone (France), a joint research
+      unit (CNRS / Aix-Marseille University).
+  institutional:
+    fr: >-
+      Laurent Perrinet est chercheur en neurosciences computationnelles, directeur de
+      recherche du CNRS à l'Institut de Neurosciences de la Timone à Marseille. Il
+      s'intéresse à une question fondamentale : comment une information visuelle
+      fragmentée et incertaine, échantillonnée de façon non uniforme par la rétine,
+      devient-elle une perception cohérente puis une décision d'action, comme une
+      saccade qui pointe vers un objet recherché ? La clé est de comprendre ces
+      processus comme prédictifs : la rétinotopie fovéale permet d'anticiper où et quoi
+      regarder tout en guidant les saccades, et cette prédiction s'appuie sur les
+      connexions récurrentes du cortex visuel primaire. Il en propose une implémentation
+      physique sous forme de réseaux de neurones impulsionnels, avec des gains énergétiques
+      de plusieurs centaines de fois par rapport aux méthodes analogiques classiques.
+      Ce principe s'étend à la prévision de séries temporelles et aux textures dynamiques
+      naturelles, et ouvre des pistes pour une intelligence artificielle plus sobre et
+      plus robuste.
+    en: >-
+      Laurent Perrinet is a computational neuroscientist at the CNRS, research director
+      at the Institut de Neurosciences de la Timone in Marseille. He addresses a
+      fundamental question: how does fragmentary and uncertain visual information,
+      sampled non-uniformly by the retina, become a coherent percept and then a decision
+      to act, such as a saccade that points towards a sought object? The key is to
+      understand these processes as predictive: foveal retinotopy makes it possible to
+      anticipate where and what to look at while guiding saccades, and this prediction
+      relies on the recurrent connections of the primary visual cortex. He proposes a
+      physical implementation of it as spiking neural networks, with energy gains of
+      several hundred times compared with classical analogue methods. This principle
+      extends to time-series forecasting and to natural dynamic textures, and opens the
+      way to a more frugal and more robust artificial intelligence.
+
+# Contrats / financements (section « Contrats » du CV).
+# role: "porteur" (PI) ou "collaborateur".
+grants:
+  - name: "AgileNeuRobot"
+    id: "ANR-20-CE23-0021"
+    role: "porteur"
+    funder: "ANR — CES CE23 Intelligence Artificielle"
+    title: "Robots aériens agiles biomimétiques pour le vol en conditions réelles"
+    budget: "435 k€"
+    note: "Collaboration avec Stéphane Viollet (BioRobotique, ISM) et Ryad Benosman (Institut de la Vision)"
+  - name: "Polychronies"
+    id: "AMX-21-RID-025"
+    role: "porteur"
+    funder: "France 2030 / Initiative d'Excellence Aix-Marseille Université (A*MIDEX)"
+    budget: "100 k€"
+  - name: "Emergences"
+    role: "collaborateur"
+    funder: "CEA"
+    title: "Near-physics emerging models for embedded AI"
+    start: "2023"
+    end: "2027"
+  - name: "APROVIS3D"
+    role: "collaborateur"
+    funder: "ANR"
+    title: "Event-Based Artificial Intelligence"
+    start: "2019"
+    end: "2023"
+    note: "Coordination Jean Martinet (Université Côte d'Azur, Nice)"
+  - name: "ANR PRIOSENS"
+    role: "collaborateur"
+    title: "Modelling behavioural and neuronal data within the active inference framework"
+    start: "2021"
+    end: "2025"
+    note: "Avec Anna Montagnini"
+  - name: "ANR ShootingStar"
+    role: "collaborateur"
+    start: "2021"
+    end: "2024"
+    note: "Avec Frédéric Chavane"
+  - name: "ANR ACES"
+    role: "collaborateur"
+    title: "Assignment of credit and constraints on eye movement learning"
+    start: "2022"
+    end: "2026"
+    note: "Avec Anna Montagnini"
+  - name: "ANR RubinVase"
+    role: "collaborateur"
+    start: "2021"
+    end: "2024"
+    note: "Avec Dario Prandi et Luca Calatroni"
+  - name: "ANR PredictEye"
+    role: "collaborateur"
+    title: "Mapping and predicting trajectories for eye movements"
+    start: "2018"
+    end: "2022"
+    note: "Avec Guillaume Masson"
+  - name: "PhD ICN"
+    role: "collaborateur"
+    title: "Grant from the Ph.D. program in Integrative and Clinical Neuroscience"
+    start: "2017"
+    end: "2021"
+  - name: "PhD DOC2AMU"
+    role: "collaborateur"
+    funder: "H2020 — Marie Skłodowska-Curie Actions (Excellence)"
+    start: "2016"
+    end: "2019"
+  - name: "SpikeAI"
+    role: "collaborateur"
+    title: "Algorithmes événementiels d'Intelligence Artificielle — Défi Biomimétisme (lauréat 2019)"
+    start: "2019"
+    end: "2019"
+  - name: "ANR Horizontal-V1"
+    role: "collaborateur"
+    title: "Connectivité Horizontale et Prédiction de Cohérences dans l'Intégration de Contour"
+    start: "2017"
+    end: "2021"
+    note: "Avec Yves Fregnac et Frédéric Chavane"
+  - name: "ANR CausaL"
+    role: "collaborateur"
+    title: "Cognitive Architectures of Causal Learning"
+    start: "2017"
+    end: "2021"
+    note: "Avec Andrea Brovelli"
+  - name: "PACE-ITN"
+    role: "collaborateur"
+    funder: "Marie Curie ITN"
+    title: "From Neuroscience to neuro-inspired computing"
+    start: "2015"
+    end: "2019"
+    note: "Avec Anna Montagnini"
+  - name: "ANR BalaV1"
+    role: "collaborateur"
+    title: "Balanced states in area V1"
+    start: "2013"
+    end: "2016"
+    note: "Avec Frédéric Chavane"
+  - name: "ANR REM"
+    role: "collaborateur"
+    title: "Renforcement et mouvements oculaires"
+    start: "2013"
+    end: "2016"
+    note: "Avec Anna Montagnini"
+  - name: "ANR SPEED"
+    role: "collaborateur"
+    title: "Traitement de la vitesse dans les scènes visuelles naturelles"
+    start: "2013"
+    end: "2016"
+    note: "Avec Guillaume Masson"
+  - name: "ANR TRAJECTORY"
+    role: "collaborateur"
+    start: "2016"
+    end: "2019"
+    note: "Avec Frédéric Chavane"
+  - name: "BrainScaleS"
+    role: "collaborateur"
+    title: "Brain-inspired multiscale computation in neuromorphic hybrid systems"
+    start: "2011"
+    end: "2014"
+    note: "Avec Guillaume Masson"
+  - name: "CODDE"
+    role: "collaborateur"
+    title: "Understanding brain and behaviour"
+    start: "2008"
+    end: "2012"
+    note: "Avec Guillaume Masson"
+  - name: "FACETS-ITN"
+    role: "collaborateur"
+    title: "From Neuroscience to neuro-inspired computing"
+    start: "2010"
+    end: "2013"
+    note: "Avec Guillaume Masson"
+  - name: "FACETS"
+    role: "collaborateur"
+    title: "Fast Analog Computing with Emergent Transient States"
+    start: "2006"
+    end: "2010"
+    note: "Avec Guillaume Masson"
+
+# Encadrement (section « Encadrement de thèse et post-doctorants »).
+supervision:
+  current:
+    - student: "Alexis Gleyo"
+      title: "Apprentissage auto-supervisé bio-inspiré de la dynamique du contrôle d'une tâche d'interception dans les cortex visuel et moteur"
+      period: "2026-2029"
+      role: "direction à 50 % avec Sophie Denève (INT)"
+    - student: "Alexandre Lainé"
+      title: "Model-based analysis of neurobiological data"
+      period: "2024-2027"
+      role: "direction à 50 % avec Sophie Denève (INT)"
+    - student: "Kevin Mairot"
+      title: "Diagnostic des rétinopathies pigmentaires par IA : de l'imagerie rétinienne au gène"
+      period: "2023-2027"
+      role: "direction à 50 % avec Frédéric Matonti (INT)"
+    - student: "Agathe Choplin"
+      title: "Characterization of Physiological States using Machine Learning"
+      period: "2024-2027"
+      role: "direction à 50 % avec Thomas Rakotomamonjy (ONERA)"
+    - student: "Charlotte Roy"
+      title: "Impact de l'incarnation dans un avatar sur le bien-être et la prise de décision dans le Métaverse"
+      period: "2024-2027"
+      role: "direction à 50 % avec Olivia Petit (KEDGE)"
+    - student: "Arthur Bertin Barraud"
+      title: "Contrôle neuromodulateur du traitement prédictif dans les circuits corticaux visuels"
+      period: "2026-2029"
+      role: "co-direction avec Ede Rancz (INMED)"
+    - student: "Matthis Dallain"
+      title: "Focus of attention: a sensory-motor task for energy reduction in spiking neural networks"
+      period: "2024-2027"
+      role: "direction Benoît Miramond, co-direction 33 % avec Laurent Rodriguez (LEAT, Université Côte d'Azur)"
+  past:
+    - student: "Hilde Teigen"
+      kind: "PhD"
+      title: "Mécanismes neuromodulateurs du codage prédictif dans le cortex visuel de la souris"
+      period: "2023-2025"
+      role: "direction à 50 % (INMED) — thèse arrêtée le 7 janvier 2025"
+    - student: "Jean-Nicolas Jérémie"
+      kind: "PhD"
+      title: "Foveal Retinotopy and Dual Pathways: A Computational Model for Active Visual Search"
+      period: "2021-2025"
+      role: "direction — bourse AgileNeuRobot (ANR-20-CE23-0021), soutenue en octobre 2025"
+    - student: "Thomas Kronland-Martinet"
+      kind: "post-doc"
+      title: "Ultra-fast processing of sensor inputs acquired by an event camera"
+      period: "2025"
+      role: "bourse AgileNeuRobot (ANR-20-CE23-0021)"
+    - student: "Adrien Fois"
+      kind: "post-doc"
+      title: "Accurate detection of precise spiking motifs in neurobiological data"
+      period: "2023-2025"
+      role: "bourse Polychronies (AMX-21-RID-025)"
+    - student: "Antoine Grimaldi"
+      kind: "PhD"
+      title: "Ultra-fast vision using Spiking Neural Networks"
+      period: "2020-2023"
+      role: "bourse APROVIS3D (ANR-19-CHR3-0008-03)"
+    - student: "Amélie Gruel"
+      kind: "PhD"
+      title: "Design of bio-inspired spiking neural networks (spiking neurons) for event-based stereovision"
+      period: "2020-2023"
+      role: "bourse APROVIS3D (ANR-19-CHR3-0008-03)"
+    - student: "Hugo Ladret"
+      kind: "PhD"
+      title: "A multiscale cortical model to account for orientation selectivity in natural-like stimulations"
+      period: "2019-2023"
+      role: "direction, bourse AMU, co-direction Christian Casanova, cotutelle Université de Montréal"
+    - student: "Alberto Arturo Vergani"
+      kind: "post-doc"
+      title: "Visual computations using Spatio-temporal Diffusion Kernels and Traveling Waves"
+      period: "2020-2021"
+    - student: "Victor Boutin"
+      kind: "PhD"
+      title: "Controlling an aerial robot by human semaphore gestures using a bio-inspired neural network"
+      period: "2016-2020"
+      role: "bourse AMIDEX"
+    - student: "Angelo Franciosini"
+      kind: "PhD"
+      title: "Trajectories in natural images and the sensory processing of contours"
+      period: "2017-2021"
+    - student: "Kiana Mansour Pour"
+      kind: "PhD"
+      title: "Predicting and selecting sensory events: inference for smooth eye movements"
+      period: "2015-2018"
+    - student: "Jean-Bernard Damasse"
+      kind: "PhD"
+      title: "Smooth pursuit eye movements and learning: Role of motion probability and reinforcement contingencies"
+      period: "2014-2017"
+    - student: "Mina A Khoei"
+      kind: "PhD"
+      title: "Emerging properties in a neural field model implementing probabilistic prediction"
+      period: "2011-2014"
+    - student: "Wahiba Taouali"
+      kind: "post-doc"
+      title: "Motion Integration By V1 Population"
+      period: "2013-2015"
+    - student: "Nicole Voges"
+      kind: "post-doc"
+      title: "Complex dynamics in recurrent cortical networks based on spatially realistic connectivities"
+      period: "2008-2010"
+    - student: "Jens Kremkow"
+      kind: "PhD"
+      title: "Correlating Excitation and Inhibition in Visual Cortical Circuits: Functional Consequences and Biological Feasibility"
+      period: "2006-2009"
+
+# Enseignement (section « Enseignement »).
+teaching:
+  - course: "Artificial neural networks and machine learning applied to the understanding of biological vision"
+    program: "Master M4NC, Institut NeuroMod"
+    years: "2023-2026"
+  - course: "Master 1 Neurosciences et Sciences Cognitives"
+    years: "2023-2026"
+  - course: "NeuroSchool PhD Program in Neuroscience"
+    years: "2023-2026"
+  - course: "Cours magistraux de Neurosciences Computationnelles (Licence Sciences et Humanités ; programme de thèse Marseillais en Neurosciences)"
+    years: "2018-2019"
+  - course: "École d'été Valparaiso (Chili) — adaptation comportementale, compensation des délais, modélisation bayésienne, tutoriel réseaux à spikes"
+    years: "2019"
+
+# Logiciels open source (section « Développements de logiciels »).
+software:
+  - name: "AnEMo"
+    url: "https://github.com/invibe/AnEMo"
+    description: "Traitement du signal pour l'analyse des mouvements des yeux"
+  - name: "MotionClouds"
+    url: "http://github.com/NeuralEnsemble/MotionClouds"
+    description: "Génération de textures pour la perception du mouvement"
+  - name: "LeCheapEyeTracker"
+    url: "https://github.com/laurentperrinet/LeCheapEyeTracker"
+    description: "Oculomètre minimal utilisant l'apprentissage profond"
+  - name: "openRetina"
+    url: "https://github.com/laurentperrinet/openRetina"
+    description: "Caméra événementielle minimaliste"
+  - name: "SparseHebbianLearning"
+    url: "http://github.com/bicv/SparseHebbianLearning"
+    description: "Apprentissage non-supervisé d'images naturelles"
+  - name: "SLIP"
+    url: "http://github.com/bicv/SLIP"
+    description: "Simple Library for Image Processing"
+  - name: "LogGabor"
+    url: "http://github.com/bicv/LogGabor"
+    description: "Représentations multi-échelles des contours"
+  - name: "SparseEdges"
+    url: "http://github.com/bicv/SparseEdges"
+    description: "Codage épars d'images naturelles"
+  - name: "MotionParticles"
+    url: "https://github.com/laurentperrinet/Khoei_2017_PLoSCB"
+    description: "Prédiction dynamique par filtrage particulaire"
+
+# Responsabilités collectives et expertise (sections « Encadrement, animation et
+# management de la recherche » et « Expertise scientifique »).
+service:
+  - role: "Co-animation du Computational Neuroscience Center (CONECT), incubateur au sein de l'INT"
+  - role: "Commission interdisciplinaire « Modélisation mathématique, informatique et physique pour les sciences du vivant » (CID51), CNRS"
+    period: "2022-01 à 2025-06"
+  - role: "Co-organisation de la conférence internationale SNUFA « Spiking Neural networks as Universal Function Approximators »"
+    period: "2024-11"
+  - role: "Relecteur pour 31 articles internationaux (Cell Reports, Nature Human Behaviour, Neuroscience and Biobehavioral Reviews, PLOS ONE, iScience, PLoS CB, PLoS Biology, Vision Research)"
+  - role: "Membre de jurys de bourses internationales (Belgique, Pays-Bas, Australie, Canada, États-Unis)"
+  - role: "Missions d'expertise scientifique (Unistellar, Marseille ; NextMind, Paris)"
+    period: "2019-2020"
