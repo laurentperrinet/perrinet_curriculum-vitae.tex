@@ -14,9 +14,17 @@ Ce dépôt contient les sources LaTeX (compilées avec `lualatex` via `latexmk`)
 
 ### Documents
 
-* **CV court** : [version française](perrinet_curriculum-vitae-short_fr.pdf) ([source](perrinet_curriculum-vitae-short_fr.tex)) · [English version](perrinet_curriculum-vitae-short_en.pdf) ([source](perrinet_curriculum-vitae-short_en.tex))
-* **CV détaillé** : [version française](perrinet_curriculum-vitae-full_fr.pdf) ([source](perrinet_curriculum-vitae-full_fr.tex)) · [English version](perrinet_curriculum-vitae-full_en.pdf) ([source](perrinet_curriculum-vitae-full_en.tex))
-* **Liste complète des publications** : [version française](perrinet_publications_fr.pdf) ([source](perrinet_publications_fr.tex)) · [English version](perrinet_publications_en.pdf) ([source](perrinet_publications_en.tex))
+Les PDF sont compilés automatiquement par [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) à chaque push sur `master` (moteur `lualatex`, bibliographies `biblatex`/`biber`, via le `Makefile`). Ouvrir le build le plus récent, puis télécharger le document voulu dans la section **Artifacts** — un artifact par document :
+
+| Document | Source LaTeX | Artifact |
+| --- | --- | --- |
+| CV court — français | [perrinet_curriculum-vitae-short_fr.tex](perrinet_curriculum-vitae-short_fr.tex) | `perrinet_curriculum-vitae-short_fr` |
+| CV court — English | [perrinet_curriculum-vitae-short_en.tex](perrinet_curriculum-vitae-short_en.tex) | `perrinet_curriculum-vitae-short_en` |
+| CV détaillé — français | [perrinet_curriculum-vitae-full_fr.tex](perrinet_curriculum-vitae-full_fr.tex) | `perrinet_curriculum-vitae-full_fr` |
+| CV détaillé — English | [perrinet_curriculum-vitae-full_en.tex](perrinet_curriculum-vitae-full_en.tex) | `perrinet_curriculum-vitae-full_en` |
+| Liste des publications — français | [perrinet_publications_fr.tex](perrinet_publications_fr.tex) | `perrinet_publications_fr` |
+| Liste des publications — English | [perrinet_publications_en.tex](perrinet_publications_en.tex) | `perrinet_publications_en` |
+
 * **Bases bibliographiques** (BibTeX) : [publications](LaurentPerrinet_publications.bib) · [communications](LaurentPerrinet_talks.bib)
 
 ### Compilation
@@ -46,9 +54,17 @@ This repository holds the LaTeX sources (built with `lualatex` through `latexmk`
 
 ### Documents
 
-* **Short CV**: [English version](perrinet_curriculum-vitae-short_en.pdf) ([source](perrinet_curriculum-vitae-short_en.tex)) · [version française](perrinet_curriculum-vitae-short_fr.pdf) ([source](perrinet_curriculum-vitae-short_fr.tex))
-* **Detailed CV**: [English version](perrinet_curriculum-vitae-full_en.pdf) ([source](perrinet_curriculum-vitae-full_en.tex)) · [version française](perrinet_curriculum-vitae-full_fr.pdf) ([source](perrinet_curriculum-vitae-full_fr.tex))
-* **Complete list of publications**: [English version](perrinet_publications_en.pdf) ([source](perrinet_publications_en.tex)) · [version française](perrinet_publications_fr.pdf) ([source](perrinet_publications_fr.tex))
+The PDFs are built automatically by [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) on every push to `master` (`lualatex` engine, `biblatex`/`biber` bibliographies, through the `Makefile`). Open the latest build, then download the wanted document from the **Artifacts** section — one artifact per document:
+
+| Document | LaTeX source | Artifact |
+| --- | --- | --- |
+| Short CV — English | [perrinet_curriculum-vitae-short_en.tex](perrinet_curriculum-vitae-short_en.tex) | `perrinet_curriculum-vitae-short_en` |
+| Short CV — français | [perrinet_curriculum-vitae-short_fr.tex](perrinet_curriculum-vitae-short_fr.tex) | `perrinet_curriculum-vitae-short_fr` |
+| Detailed CV — English | [perrinet_curriculum-vitae-full_en.tex](perrinet_curriculum-vitae-full_en.tex) | `perrinet_curriculum-vitae-full_en` |
+| Detailed CV — français | [perrinet_curriculum-vitae-full_fr.tex](perrinet_curriculum-vitae-full_fr.tex) | `perrinet_curriculum-vitae-full_fr` |
+| Publication list — English | [perrinet_publications_en.tex](perrinet_publications_en.tex) | `perrinet_publications_en` |
+| Publication list — français | [perrinet_publications_fr.tex](perrinet_publications_fr.tex) | `perrinet_publications_fr` |
+
 * **Bibliographic databases** (BibTeX): [publications](LaurentPerrinet_publications.bib) · [talks](LaurentPerrinet_talks.bib)
 
 ### Building
