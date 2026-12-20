@@ -2,7 +2,7 @@
 """Exporter la base de données académique (BibTeX + profile.yaml) en JSON/CSV.
 
 Lit   : LaurentPerrinet_publications.bib, LaurentPerrinet_talks.bib, data/profile.yaml
-Écrit : exports/{publications,talks,profile}.{json,csv}
+Écrit : exports/{publications,talks}.{json,csv} + profile.json
 
 Les JSON conservent tous les champs (abstracts, tous les urls_*) ; les CSV sont
 aplatis pour les tableurs/formulaires (listes jointes par « ; », abstracts exclus).
