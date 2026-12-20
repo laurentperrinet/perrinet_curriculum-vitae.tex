@@ -26,25 +26,96 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Install TeX Live (lualatex + biblatex/biber + french)
+      # texlive-luatex provides luaotfload, which lualatex needs to load the
+      # OTF fonts used by fontspec (Latin Modern). It is merely a *Suggests*
+      # of the other texlive packages, hence it must be listed explicitly.
+      - name: Install TeX Live (lualatex + luaotfload + biblatex/biber + french)
         run: |
           sudo apt-get update
           sudo apt-get install -y \
             latexmk biber lmodern \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra \
-            texlive-bibtex-extra texlive-lang-french texlive-fonts-recommended
+            texlive-bibtex-extra texlive-lang-french texlive-fonts-recommended \
+            texlive-luatex
 
       - name: Verify toolchain
         run: |
           lualatex --version | head -1
           biber --version | head -1
           latexmk --version | head -1
+          kpsewhich luaotfload-main.lua
 
+      # Fail fast with an explicit list if any package the documents load is
+      # missing from the installation above (better than a cryptic font error
+      # halfway through latexmk).
+      - name: Check the LaTeX packages used by the documents
+        run: |
+          missing=0
+          for f in fontspec.sty xltxtra.sty geometry.sty marginnote.sty sectsty.sty \
+                   ulem.sty eurosym.sty etaremune.sty fltpage.sty csquotes.sty \
+                   enumitem.sty nag.sty xpatch.sty microtype.sty biblatex.sty \
+                   bm.sty pdfpages.sty tikz.sty xcolor.sty multicol.sty \
+                   graphicx.sty hyperref.sty lmodern.sty; do
+            if ! kpsewhich "$f" > /dev/null; then
+              echo "MISSING: $f"
+              missing=1
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "::error::Missing LaTeX packages listed above — add them to the apt-get install line"
+            exit 1
+          fi
+          echo "All required packages are present"
+
+      # -B: CI must never trust timestamps (a stray tracked PDF used to make
+      # `make` silently skip the whole build).
       - name: Build ${{ matrix.doc }}.pdf
-        run: make ${{ matrix.doc }}.pdf
+        run: make -B ${{ matrix.doc }}.pdf
 
       - name: Upload ${{ matrix.doc }}
         uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.doc }}
           path: ${{ matrix.doc }}.pdf
+
+  # Publish the six PDFs on the `pdf` branch of the repository (a corner of
+  # the repo that never pollutes `master`), so the README can link them
+  # directly: GitHub Pages serves them inline, unlike workflow artifacts
+  # which can only be downloaded as a zip.
+  publish:
+    name: Publish PDFs to the pdf branch
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Download the built PDFs
+        uses: actions/download-artifact@v7
+        with:
+          pattern: perrinet-*
+          merge-multiple: true
+          path: pdfs
+
+      - name: Commit the PDFs to the pdf branch
+        run: |
+          set -eu
+          n=$(find pdfs -maxdepth 1 -name '*.pdf' | wc -l)
+          [ "$n" -eq 6 ] || { echo "expected 6 PDFs, got $n"; exit 1; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin pdf 2> /dev/null; then
+            git checkout -B pdf FETCH_HEAD
+            git rm -rf --quiet .
+          else
+            git checkout --orphan pdf
+            git read-tree --empty
+          fi
+          cp pdfs/*.pdf .
+          git add -- *.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish PDFs (build of ${GITHUB_SHA:0:7})"
+            git push origin pdf
+          fi
+          git ls-tree --name-only pdf
