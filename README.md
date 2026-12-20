@@ -42,14 +42,6 @@ Les PDF sont compilés automatiquement par [GitHub Actions](https://github.com/l
 
 `make` construit tous les PDF localement, `make clean` supprime les fichiers intermédiaires ; les PDF ne sont pas versionnés sur `master`.
 
-### Base de données
-
-Ce dépôt sert aussi de base de données académique :
-
-* **`data/profile.yaml`** — identité, positions, diplômes, contrats, encadrements, enseignements, logiciels et biosketchs (brouillon à valider).
-* **BibTeX** — publications et communications : la source de vérité, synchronisée avec le site [laurentperrinet.github.io](https://laurentperrinet.github.io/).
-* **Exports** — `make venv` puis `make export` génère `exports/{publications,talks}.{json,csv}` et `exports/profile.json` pour remplir des formulaires (JSON complet, CSV aplati pour tableurs).
-
 [↑ Haut de page](#top)
 
 <a id="english"></a>
@@ -87,13 +79,5 @@ The key is to understand these processes as predictive: foveal retinotopy makes 
 The PDFs are built automatically by [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) on every push to `master` (`lualatex` engine, `biblatex`/`biber` bibliographies, through the `Makefile`), then published by the action on the [`pdf`](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/tree/pdf) branch of the repository — hence the direct links in the *Documents* section. Builds also remain downloadable as *artifacts* of each workflow run.
 
 `make` builds all the PDF files locally, `make clean` removes the intermediate files; the PDFs are not versioned on `master`.
-
-### Database
-
-This repository doubles as an academic database:
-
-* **`data/profile.yaml`** — identity, positions, degrees, grants, supervision, teaching, software and biosketches (draft, to be validated).
-* **BibTeX** — publications and talks: the source of truth, synced with the [laurentperrinet.github.io](https://laurentperrinet.github.io/) site.
-* **Exports** — `make venv` then `make export` generates `exports/{publications,talks}.{json,csv}` and `exports/profile.json` for filling forms (full JSON, flattened CSV for spreadsheets).
 
 [↑ Top of page](#top)
