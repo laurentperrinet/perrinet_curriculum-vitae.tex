@@ -94,7 +94,7 @@ jobs:
       - name: Download the built PDFs
         uses: actions/download-artifact@v7
         with:
-          pattern: perrinet-*
+          pattern: perrinet_*
           merge-multiple: true
           path: pdfs
 
