@@ -52,7 +52,7 @@ jobs:
         run: |
           missing=0
           for f in fontspec.sty xltxtra.sty geometry.sty marginnote.sty sectsty.sty \
-                   ulem.sty eurosym.sty etaremune.sty fltpage.sty csquotes.sty \
+                   ulem.sty eurosym.sty etaremune.sty csquotes.sty \
                    enumitem.sty nag.sty xpatch.sty microtype.sty biblatex.sty \
                    bm.sty pdfpages.sty tikz.sty xcolor.sty multicol.sty \
                    graphicx.sty hyperref.sty lmodern.sty; do
