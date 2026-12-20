@@ -20,6 +20,23 @@ identity:
   birth_place: "Talence (Gironde, France)"
   address: "27, Bd. Jean Moulin, 13385 Marseille Cedex 5, France"
 
+# Identifiants externes — synchronisés depuis Wikidata Q41044602 (décembre 2026).
+# L'ORCID figure déjà dans identity ci-dessus. Valeurs à réconcilier avec les
+# sources officielles ; certains identifiants peuvent être obsolètes (cf. note publons).
+identifiers:
+  hal: "laurent-perrinet"
+  google_scholar: "TVyUV38AAAAJ"
+  scopus: "23029018400"
+  wos_researcherid: "C-4900-2009"
+  viaf: "213064587"
+  idref: "074493701"
+  dblp: "09/8536"
+  zbmath: "perrinet.laurent-u"
+  publons: "1206845"  # obsolète — Publons fusionné dans Web of Science
+  github: "laurentperrinet"
+  mastodon: "laurentperrinet@neuromatch.social"
+  google_kg: "/g/11jcq7dmlf"
+
 affiliations:
   - name: "Institut de Neurosciences de la Timone (INT)"
     umr: "UMR 7289"
