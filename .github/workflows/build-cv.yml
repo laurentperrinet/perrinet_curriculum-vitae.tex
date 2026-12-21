@@ -2,7 +2,7 @@ name: Build CV PDFs
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -79,7 +79,7 @@ jobs:
           path: ${{ matrix.doc }}.pdf
 
   # Publish the six PDFs on the `pdf` branch of the repository (a corner of
-  # the repo that never pollutes `master`), so the README can link them
+  # the repo that never pollutes `main`), so the README can link them
   # directly: GitHub Pages serves them inline, unlike workflow artifacts
   # which can only be downloaded as a zip.
   publish:
@@ -113,7 +113,7 @@ jobs:
             git read-tree --empty
           fi
           cp pdfs/*.pdf .
-          # -f: master's .gitignore lists *.pdf; the pdf branch must carry them
+          # -f: main's .gitignore lists *.pdf; the pdf branch must carry them
           git add --force -- *.pdf
           if ! git diff --cached --quiet; then
             git commit -m "Publish PDFs (build of ${GITHUB_SHA:0:7})"

@@ -38,9 +38,9 @@ La clé est de comprendre ces processus comme prédictifs : la rétinotopie fov�
 
 ### Compilation
 
-Les PDF sont compilés automatiquement par [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) à chaque push sur `master` (moteur `lualatex`, bibliographies `biblatex`/`biber`, via le `Makefile`), puis publiés par l'action sur la branche [`pdf`](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/tree/pdf) du dépôt — d'où les liens directs de la section *Documents*. Les builds restent aussi téléchargeables comme *artifacts* de chaque run du workflow.
+Les PDF sont compilés automatiquement par [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) à chaque push sur `main` (moteur `lualatex`, bibliographies `biblatex`/`biber`, via le `Makefile`), puis publiés par l'action sur la branche [`pdf`](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/tree/pdf) du dépôt — d'où les liens directs de la section *Documents*. Les builds restent aussi téléchargeables comme *artifacts* de chaque run du workflow.
 
-`make` construit tous les PDF localement, `make clean` supprime les fichiers intermédiaires ; les PDF ne sont pas versionnés sur `master`.
+`make` construit tous les PDF localement, `make clean` supprime les fichiers intermédiaires ; les PDF ne sont pas versionnés sur `main`.
 
 [↑ Haut de page](#top)
 
@@ -76,8 +76,8 @@ The key is to understand these processes as predictive: foveal retinotopy makes 
 
 ### Building
 
-The PDFs are built automatically by [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) on every push to `master` (`lualatex` engine, `biblatex`/`biber` bibliographies, through the `Makefile`), then published by the action on the [`pdf`](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/tree/pdf) branch of the repository — hence the direct links in the *Documents* section. Builds also remain downloadable as *artifacts* of each workflow run.
+The PDFs are built automatically by [GitHub Actions](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/actions/workflows/build-cv.yml) on every push to `main` (`lualatex` engine, `biblatex`/`biber` bibliographies, through the `Makefile`), then published by the action on the [`pdf`](https://github.com/laurentperrinet/perrinet_curriculum-vitae.tex/tree/pdf) branch of the repository — hence the direct links in the *Documents* section. Builds also remain downloadable as *artifacts* of each workflow run.
 
-`make` builds all the PDF files locally, `make clean` removes the intermediate files; the PDFs are not versioned on `master`.
+`make` builds all the PDF files locally, `make clean` removes the intermediate files; the PDFs are not versioned on `main`.
 
 [↑ Top of page](#top)
