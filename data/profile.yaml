@@ -43,6 +43,16 @@ affiliations:
     parent: "CNRS / Aix-Marseille Université"
     team: "NeOpTo — NEural OPerations in TOpographies"
 
+# Informations administratives CNRS — formulaire « Informations chercheur ».
+# Source : formulaire administratif CNRS (décembre 2026).
+cnrs:
+  agent_number: "00024609"
+  family_name: "PERRINET"
+  given_name: "Laurent"
+  assignment: "Institut de Neurosciences de la Timone"
+  grade: "Directeur de recherche de 2ème classe titulaire"
+  regional_delegation: "Provence et Corse"
+
 # Positions professionnelles, de la plus récente à la plus ancienne.
 positions:
   - role: "Directeur de Recherche (DR2, section CID51)"

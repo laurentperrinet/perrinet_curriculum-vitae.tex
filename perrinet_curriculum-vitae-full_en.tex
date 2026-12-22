@@ -15,6 +15,12 @@
 \usepackage[utf8]{inputenc}%
 \usepackage[english]{babel}%
 \usepackage{lmodern}
+% Unicode glyphs missing from the EC/T1 fonts under LuaLaTeX: compose them
+% instead of letting them drop (Š in the bibliography, curly apostrophes).
+\usepackage{newunicodechar}
+\newunicodechar{Š}{\v{S}}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
 \usepackage{csquotes}%
 %% --- unit formatting ---
 \usepackage{microtype}	% Better typography \tolerance 1414
@@ -176,6 +182,7 @@ pdfsubject={\Title}%
 
 \begin{itemize}
 \item Research Director (DR2, CNRS), Affiliation: \Team\ - \Institute\ (\InstituteUMR)
+\item CNRS agent number: 00024609, Grade: Research Director of 2nd class (tenured), Regional delegation: Provence et Corse
 \item Address: \Address
 \item E-mail: \url{mailto:\Email}
 \item URL: \url{\Website}

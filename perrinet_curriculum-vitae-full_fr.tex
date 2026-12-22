@@ -14,6 +14,12 @@
 \usepackage[utf8]{inputenc}%
 \usepackage[french]{babel}%
 \usepackage{lmodern}
+% Unicode glyphs missing from the EC/T1 fonts under LuaLaTeX: compose them
+% instead of letting them drop (Š in the bibliography, curly apostrophes).
+\usepackage{newunicodechar}
+\newunicodechar{Š}{\v{S}}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
 % \usepackage[utf8]{inputenc}%
 % \usepackage[official]{eurosym}
 \usepackage{csquotes}%
@@ -233,6 +239,7 @@ pdfsubject={\Title}%
 
 \begin{itemize}
 \item Directeur de Recherche (DR2, CNRS), Affiliation: \Team\ - \Institute\ (\InstituteUMR)
+\item N° d'agent CNRS: 00024609, Grade: Directeur de recherche de 2ème classe titulaire, Délégation régionale: Provence et Corse
 \item Adresse: \Address
 \item E-mail: \url{mailto:\Email}
 \item URL: \url{\Website}

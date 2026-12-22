@@ -19,6 +19,11 @@ UMR 7289, CNRS / Aix-Marseille Université\\ 27, Bd. Jean Moulin, 13385 Marseill
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{xltxtra}
 \defaultfontfeatures{Mapping=tex-text}
+% Unicode glyphs composed via accents (Š in the bibliography, curly apostrophes).
+\usepackage{newunicodechar}
+\newunicodechar{Š}{\v{S}}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
 % ---- ANNÉES EN MARGE
 \usepackage{marginnote}
 \newcommand{\years}[1]{\marginnote{\scriptsize #1}}

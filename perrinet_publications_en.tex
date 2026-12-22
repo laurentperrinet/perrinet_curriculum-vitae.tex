@@ -13,6 +13,12 @@
 \usepackage{csquotes}%
 \usepackage{etaremune}%
 \usepackage{lmodern}
+% Unicode glyphs missing from the EC/T1 fonts under LuaLaTeX: compose them
+% instead of letting them drop (Š in the bibliography, curly apostrophes).
+\usepackage{newunicodechar}
+\newunicodechar{Š}{\v{S}}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
 \usepackage{enumitem}
 % room for labels such as A65: the default \labelwidth is narrower than the label,
 % so the label would run into the text of the entry
